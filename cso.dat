@@ -1,0 +1,12 @@
+V1
+2:Generate,d
+2:req,p
+2:requestId,t
+2:redactedPrompt,z
+2:mod,r
+2:results,W
+2:system,P
+2:content,m
+2:promptTokens,E
+2:completionTokens,U
+2:raw,F
